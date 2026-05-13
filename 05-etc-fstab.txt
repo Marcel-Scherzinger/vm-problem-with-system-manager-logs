@@ -1,0 +1,20 @@
+# /etc/fstab: static file system information.
+#
+# Use 'blkid' to print the universally unique identifier for a
+# device; this may be used with UUID= as a more robust way to name devices
+# that works even if disks are added and removed. See fstab(5).
+#
+# <file system> <mount point>   <type>  <options>       <dump>  <pass>
+# / was on /dev/templateVG/root during curtin installation
+/dev/disk/by-id/dm-uuid-LVM-XCXZTuMnP0jNLoZCojkmzEgoRgS2pZzsT7Xdq7U4OTp3KzZ93T2j7zshoKOQqqKH / ext4 defaults 0 1
+# /srv was on /dev/templateVG/srv during curtin installation
+/dev/disk/by-id/dm-uuid-LVM-XCXZTuMnP0jNLoZCojkmzEgoRgS2pZzs69EENWS3fEmUvfrdB7KPb8p4onnXFha2 /srv ext4 defaults 0 1
+# /var was on /dev/templateVG/var during curtin installation
+/dev/disk/by-id/dm-uuid-LVM-XCXZTuMnP0jNLoZCojkmzEgoRgS2pZzs9qeCDhdEfZr3WBGB5iyDAyFgTa8D6DSO /var ext4 defaults 0 1
+/dev/disk/by-id/dm-uuid-LVM-XCXZTuMnP0jNLoZCojkmzEgoRgS2pZzszzcl8mmFNEDkbVC4RVxcAKegr4fKwS0T none swap sw 0 0
+# /boot/efi was on /dev/sda1 during curtin installation
+/dev/disk/by-uuid/F1E2-0D63 /boot/efi vfat defaults 0 1
+# /home was on /dev/templateVG/home during curtin installation
+/dev/disk/by-id/dm-uuid-LVM-XCXZTuMnP0jNLoZCojkmzEgoRgS2pZzsAKb2CDvQSrMB77rzuKUAiO1q1fEEw3GV /home ext4 defaults 0 1
+# /opt was on /dev/templateVG/opt during curtin installation
+/dev/disk/by-id/dm-uuid-LVM-XCXZTuMnP0jNLoZCojkmzEgoRgS2pZzsRWpOREZeALcAcQYWe11sLTfFmlQpzySt /opt ext4 defaults 0 1

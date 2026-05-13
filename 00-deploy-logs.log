@@ -1,0 +1,59 @@
+❯ just deploy-vmName
+nix run 'github:numtide/system-manager' -- switch --sudo --target-host vmName --flake ".#vmName" --ask-sudo-password
+warning: ignoring untrusted substituter 'https://cache.numtide.com', you are not a trusted user.
+Run `man nix.conf` for more information on the `substituters` configuration option.
+warning: ignoring the client-specified setting 'trusted-public-keys', because it is a restricted setting and you are not a trusted user
+Enter sudo password:
+[2026-05-13T08:05:50Z INFO  system_manager_engine::register] Trying flake URI: .#systemConfigs.x86_64-linux.vmName...
+warning: Git tree '/path/to/flake' is dirty
+warning: ignoring untrusted substituter 'https://cache.numtide.com', you are not a trusted user.
+Run `man nix.conf` for more information on the `substituters` configuration option.
+warning: ignoring the client-specified setting 'trusted-public-keys', because it is a restricted setting and you are not a trusted user
+warning: ignoring untrusted substituter 'https://cache.numtide.com', you are not a trusted user.
+Run `man nix.conf` for more information on the `substituters` configuration option.
+warning: ignoring untrusted substituter 'https://cache.numtide.com', you are not a trusted user.
+Run `man nix.conf` for more information on the `substituters` configuration option.
+warning: ignoring the client-specified setting 'trusted-public-keys', because it is a restricted setting and you are not a trusted user
+[2026-05-13T08:05:50Z INFO  system_manager_engine::register] Attribute .#systemConfigs.x86_64-linux.vmName not found in flake.
+[2026-05-13T08:05:50Z INFO  system_manager_engine::register] Trying flake URI: .#systemConfigs.vmName...
+warning: Git tree '/path/to/flake' is dirty
+warning: ignoring untrusted substituter 'https://cache.numtide.com', you are not a trusted user.
+Run `man nix.conf` for more information on the `substituters` configuration option.
+warning: ignoring the client-specified setting 'trusted-public-keys', because it is a restricted setting and you are not a trusted user
+warning: ignoring untrusted substituter 'https://cache.numtide.com', you are not a trusted user.
+Run `man nix.conf` for more information on the `substituters` configuration option.
+warning: ignoring untrusted substituter 'https://cache.numtide.com', you are not a trusted user.
+Run `man nix.conf` for more information on the `substituters` configuration option.
+warning: ignoring the client-specified setting 'trusted-public-keys', because it is a restricted setting and you are not a trusted user
+[2026-05-13T08:05:50Z INFO  system_manager_engine::register] Success, using .#systemConfigs.vmName
+[2026-05-13T08:05:50Z INFO  system_manager_engine::register] Building new system-manager generation...
+[2026-05-13T08:05:50Z INFO  system_manager_engine::register] Running nix build...
+warning: Git tree '/path/to/flake' is dirty
+warning: ignoring untrusted substituter 'https://cache.numtide.com', you are not a trusted user.
+Run `man nix.conf` for more information on the `substituters` configuration option.
+warning: ignoring the client-specified setting 'trusted-public-keys', because it is a restricted setting and you are not a trusted user
+warning: ignoring untrusted substituter 'https://cache.numtide.com', you are not a trusted user.
+Run `man nix.conf` for more information on the `substituters` configuration option.
+warning: ignoring untrusted substituter 'https://cache.numtide.com', you are not a trusted user.
+Run `man nix.conf` for more information on the `substituters` configuration option.
+warning: ignoring the client-specified setting 'trusted-public-keys', because it is a restricted setting and you are not a trusted user
+evaluation warning: Firewall port configurations are set but will not be applied.
+                    system-manager does not manage firewall rules on the host.
+                    Ensure these ports are opened in your host firewall:
+                      TCP: 22
+evaluation warning: system-manager: the following units declare `aliases`, but system-manager does not support systemd unit aliases: the option is accepted yet nothing is emitted for it. Use a second unit definition if you need the alias name to exist. See https://github.com/numtide/system-manager/issues/423. Affected units: ssh-system-manager.service
+[2026-05-13T08:05:54Z INFO  system_manager_engine::register] Built system-manager profile /nix/store/5d6s3i8az8nv7kqfbbjbvzv8gavls5nd-system-manager
+[2026-05-13T08:05:56Z INFO  system_manager] Copying closure to target host...
+copying 10 paths...
+copying path '/nix/store/1rjhp67l10g3d3qsvyfjja5pwj758fg2-Caddyfile' to 'ssh://vmName'...
+copying path '/nix/store/ashbx5anx6k3knpq5087pni3ybcn7ag1-caddy-caddy_config-etc-link' to 'ssh://vmName'...
+copying path '/nix/store/ynpllxd9d0d23zy6c5w45mvnbqsyanjh-X-Reload-Triggers-caddy' to 'ssh://vmName'...
+copying path '/nix/store/3sjjy020k67dnnfgxs0fq9p2kfpnabi2-unit-caddy.service' to 'ssh://vmName'...
+copying path '/nix/store/62099pw9zm943qqgx32wrwpwh5b2wpp2-system-manager-units' to 'ssh://vmName'...
+copying path '/nix/store/bv6rv7sjdb4pjxg2ljlf5y84sricn91z-services' to 'ssh://vmName'...
+copying path '/nix/store/lwwk41m2rp3sbz60hmfv9mzb6bamnbla-systemd-system-etc-link' to 'ssh://vmName'...
+copying path '/nix/store/3cjv5nxysw5c386qckybxq5ry99dydab-etc-static-env' to 'ssh://vmName'...
+copying path '/nix/store/9i0a49px3r4xgghllhfvy5cq2p68gba2-etcFiles' to 'ssh://vmName'...
+copying path '/nix/store/5d6s3i8az8nv7kqfbbjbvzv8gavls5nd-system-manager' to 'ssh://vmName'...
+[2026-05-13T08:05:57Z INFO  system_manager] Successfully copied closure to target host
+[sudo] password for myUsername: [2026-05-13T08:05:58Z INFO  system_manager_engine::register] Creating new generation from /nix/store/5d6s3i8az8nv7kqfbbjbvzv8gavls
